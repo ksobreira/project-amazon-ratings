@@ -5,11 +5,13 @@ import time
 import grafo
 import graus
 import componentes
+import bipartido_ciclos
 
 CAMINHO_PADRAO = "data/amazon-ratings.edges"
 ANALISES = [
     ("Problema: Calcular graus dos vértices", graus),
     ("Problema: Componentes conexos", componentes),
+    ("Problema: Bipartição e detecção de ciclos", bipartido_ciclos),
 ]
 
 
